@@ -177,7 +177,7 @@ dl.f dt{color:var(--muted)} dl.f dd{margin:0;font-weight:600;min-width:0}
 </header>
 <div class="legend4" aria-label="Los cuatro registros">
   <div><span class="rec rec-dpp"><b>DPP</b>Pasaporte de producto</span>Qué es la pieza, de dónde viene, quién la ha tenido.</div>
-  <div><span class="rec rec-epm"><b>EPM</b>Observaciones en obra</span>Mediciones y controles sobre la pieza. Solo piezas, nunca personas.</div>
+  <div><span class="rec rec-epm"><b>EPM</b>Observaciones en obra</span>Mediciones y controles sobre la pieza.</div>
   <div><span class="rec rec-dbl"><b>DBL</b>Libro del edificio</span>Dónde está cada pieza en el edificio, tal como se construyó.</div>
   <div><span class="rec rec-dtw"><b>DTw</b>Gemelo de montaje</span>Imagen en vivo del avance, leída de los otros registros.</div>
 </div>
@@ -247,7 +247,7 @@ function pane(){
     <ul class="list" style="--c:var(--dpp)">`+steps.map(([k,t])=>P.m[k]?`<li>${t}<small>${fmt(P.m[k])}, ${hm(P.m[k])}</small></li>`:`<li class="miss">${t}<small>Sin registro. La cadena de custodia tiene un vacío.</small></li>`).join("")+`</ul>`;
   } else if(seg==="epm"){
     const list=evs(c,"epm");
-    h=`<div class="head">${rec("epm")}<p class="note">Lecturas y controles sobre esta pieza, de medidores, la grúa, el topógrafo y los inspectores. Registra la pieza, nunca a la persona.</p></div>
+    h=`<div class="head">${rec("epm")}<p class="note">Lecturas y controles sobre esta pieza, de medidores, la grúa, el topógrafo y los inspectores.</p></div>
     <ul class="list" style="--c:var(--epm)">`+list.map(e=>{ const late=e[5].slice(0,10)!==e[0].slice(0,10); const w = c==="P03" && /Humedad 18,5/.test(e[3]);
       return `<li class="${w?'warn':''}">${e[3]}<small>${e[4]} · ${fmt(e[0])}, ${hm(e[0])}${late?` · ingresada ${fmt(e[5])}`:""}</small></li>`; }).join("")+`</ul>`
       + (c==="P03"?`<p class="note">Dos lecturas de humedad con 35 minutos de diferencia no coinciden (11,8% y 18,5%). Se conservan ambas; decide una persona.</p>`:"");
