@@ -277,7 +277,7 @@ footer{border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direc
 
 <div class="legend4" aria-label="The four records">
   <div><span class="rec rec-dpp"><b>DPP</b>Product passport</span>What the part is, where it came from, who has had it.</div>
-  <div><span class="rec rec-epm"><b>EPM</b>Site observations</span>Measurements and checks on the part. Parts only, never people.</div>
+  <div><span class="rec rec-epm"><b>EPM</b>Site observations</span>Measurements and checks on the part.</div>
   <div><span class="rec rec-dbl"><b>DBL</b>Building logbook</span>Where each part sits in the building, as built.</div>
   <div><span class="rec rec-dtw"><b>DTw</b>Assembly twin</span>Live picture of progress, read from the other records.</div>
 </div>
@@ -300,7 +300,7 @@ footer{border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direc
         <span class="by">Written by: the factory, the dispatch yard, the site gate. Kept by: the manufacturer, for the life of the part.</span></div>
       <div class="rcard epm"><span class="rec rec-epm"><b>EPM</b>Site observations</span><h3>What was measured on it</h3>
         <ul><li>Moisture 11.9% at the factory, 11.8% and 18.5% on site</li><li>Crane load 2,318 kg; placed 3.6 mm from design</li><li>34 fixings; inspection passed</li></ul>
-        <span class="by">Written by: meters, the crane, the surveyor, inspectors. It records the part, never the person.</span></div>
+        <span class="by">Written by: meters, the crane, the surveyor, inspectors.</span></div>
     </div>
     <div class="arrow" aria-hidden="true">→</div>
     <div class="rcard dbl"><span class="rec rec-dbl"><b>DBL</b>Building logbook</span><h3>Where it is in the building</h3>
@@ -356,7 +356,7 @@ footer{border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direc
 <!-- 3. SITE TWIN -->
 <section class="view" id="v-site" hidden>
   <div class="who"><b>Site engineer</b><span>"What is on site, what is up, and what do I need to sort out before the next lift?"</span></div>
-  <div class="twinhead"><span class="rec rec-dtw" style="align-self:flex-start"><b>DTw</b>Assembly twin</span><p class="note" style="color:var(--ink)">This is the digital twin: a live picture of the building, coloured from the passports (DPP), the site observations (EPM) and the building logbook (DBL). It follows parts, not people. Tap any part to see what its QR code leads to.</p></div>
+  <div class="twinhead"><span class="rec rec-dtw" style="align-self:flex-start"><b>DTw</b>Assembly twin</span><p class="note" style="color:var(--ink)">This is the digital twin: a live picture of the building, coloured from the passports (DPP), the site observations (EPM) and the building logbook (DBL). Tap any part to see what its QR code leads to.</p></div>
   <div class="slider">
     <label for="day"><span class="note">Drag to move through the build</span><output id="dayout"></output></label>
     <input type="range" id="day" min="0" max="15" step="1" value="15">
@@ -398,7 +398,7 @@ footer{border-top:1px solid var(--line);padding-top:16px;display:flex;flex-direc
 <footer>
   <p>All data is invented: building ESM-01, 20 parts, 179 records, generated with seed 4411. No real companies, people or projects. The QR codes are real and readable, but the addresses they hold are example addresses that do not open anything. The five problems shown were planted on purpose so the system could be tested on finding them.</p>
   <p>DPP: digital product passport. EPM: event and performance monitoring. DBL: digital building logbook. DTw: digital twin.</p>
-  <p class="rights">© 2026 Diego Calvetti. All rights reserved. DPPChile™ is a trademark of Diego Calvetti. Registration pending with INAPI (Chile).</p>
+  <p class="rights">© 2026 Diego Calvetti. All rights reserved. DPPChile™ is a trademark of Diego Calvetti. Registration in progress with INAPI (Chile).</p>
 </footer>
 </div>
 
