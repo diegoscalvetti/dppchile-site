@@ -1,6 +1,6 @@
-# DPP Madera website
+# DPPChile website
 
-A static website for the DPP Madera proof of concept. Plain HTML and CSS with relative links,
+A static website for the DPPChile proof of concept. Plain HTML and CSS with relative links,
 so it works on any static host and offline (download the folder, open `index.html`).
 All data is invented (building ESM-01, seed 4411).
 
@@ -19,7 +19,7 @@ This repository is a published copy. The source lives in the (private) PoC repos
 `twin/` and `figures/` are regenerated there with `make site`, then copied here.
 
 The mockups are built outside this repository; replace the files in `mockups/` to update them,
-then re-add the fixed "DPP Madera home" link (`class="dppm-home"`) right after `<body>`.
+then re-add the fixed "DPPChile home" link (`class="dppm-home"`) right after `<body>`.
 
 Languages: English is the default at the site root and Spanish lives under `es/` with the same file names.
 Every page has an EN/ES switcher (`class="lang"` in the header of the site pages, `class="dppm-lang"` pill in the
