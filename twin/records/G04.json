@@ -1,20 +1,20 @@
 {
-  "query": "https://id.dppmadera.example/01/07800001000039/21/G04-36043",
+  "query": "https://id.dppchile.example/01/07800001000039/21/G04-36043",
   "ids": {
     "instance_id": [
-      "https://id.dppmadera.example/01/07800001000039/21/G04-36043"
+      "https://id.dppchile.example/01/07800001000039/21/G04-36043"
     ],
     "product_id": [
-      "https://id.dppmadera.example/01/07800001000039"
+      "https://id.dppchile.example/01/07800001000039"
     ],
     "batch_id": [
-      "https://id.dppmadera.example/01/07800001000039/10/L27-03149"
+      "https://id.dppchile.example/01/07800001000039/10/L27-03149"
     ],
     "occurrence_id": [
-      "https://id.dppmadera.example/dbl/building/ESM-01/occ/G04"
+      "https://id.dppchile.example/dbl/building/ESM-01/occ/G04"
     ],
     "process_run_id": [
-      "https://id.dppmadera.example/run/cnc/L27-03149-G04"
+      "https://id.dppchile.example/run/cnc/L27-03149-G04"
     ],
     "ifc_guid": [
       "19qDZVQVb3oPilek3FSel6"
@@ -22,13 +22,13 @@
   },
   "disputed": [],
   "dpp": {
-    "href": "/dpp/lineage/https://id.dppmadera.example/01/07800001000039/21/G04-36043",
+    "href": "/dpp/lineage/https://id.dppchile.example/01/07800001000039/21/G04-36043",
     "custody_complete": true,
     "custody_gaps": [],
     "events": 4
   },
   "epm": {
-    "href": "/epm/observations?asset_id=https://id.dppmadera.example/01/07800001000039/21/G04-36043",
+    "href": "/epm/observations?asset_id=https://id.dppchile.example/01/07800001000039/21/G04-36043",
     "observations": 5,
     "schemas": [
       "fixing/v1",
@@ -39,13 +39,13 @@
     ]
   },
   "dbl": {
-    "href": "/dbl/occurrences/https://id.dppmadera.example/dbl/building/ESM-01/occ/G04",
-    "building_id": "https://id.dppmadera.example/dbl/building/ESM-01",
+    "href": "/dbl/occurrences/https://id.dppchile.example/dbl/building/ESM-01/occ/G04",
+    "building_id": "https://id.dppchile.example/dbl/building/ESM-01",
     "storey": 3,
     "installed": true
   },
   "dtw": {
-    "href": "/dtw/assembly-state?building_id=https://id.dppmadera.example/dbl/building/ESM-01",
+    "href": "/dtw/assembly-state?building_id=https://id.dppchile.example/dbl/building/ESM-01",
     "state": "inspected",
     "flags": []
   }
