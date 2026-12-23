@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MINVU inspection protocol: requirement matrix</title>
+<meta name="description" content="How DPPChile is designed to answer each of the 24 requirements we read in Chile's MINVU inspection protocol for industrialised housing, and what the proof of concept covers so far.">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="alternate" hreflang="en" href="https://dppchile.com/minvu.html">
+<link rel="alternate" hreflang="es" href="https://dppchile.com/es/minvu.html">
+<link rel="alternate" hreflang="x-default" href="https://dppchile.com/minvu.html">
+</head>
+<body>
+<div class="wrap wide">
+
+<div class="top">
+  <a class="brand" href="index.html">DPPChile</a>
+  <nav aria-label="Site">
+    <a href="index.html#records">The four records</a>
+    <a href="index.html#audiences">Find your way in</a>
+    <a href="poc.html">Proof of concept results</a>
+    <a href="minvu.html" aria-current="page">MINVU protocol</a>
+    <a href="twin/index.html">Assembly twin</a>
+    <span class="lang" aria-label="Language"><a href="minvu.html" aria-current="page">EN</a><a href="es/minvu.html" hreflang="es" lang="es">ES</a></span>
+  </nav>
+</div>
+
+<header class="hero">
+  <div class="eyebrow">Proof of concept · inspection protocol</div>
+  <h1>DPPChile and the MINVU inspection protocol: requirement matrix</h1>
+  <p class="lede">Chile's Ministry of Housing and Urbanism (MINVU) has a protocol for inspecting industrialised housing, in the plant and on site. This page takes it requirement by requirement and shows what DPPChile is designed to do, who is responsible, and what record is kept.</p>
+  <div class="banner"><b>This is a design target, not a result.</b> The goal is to cover 100% of the protocol. The proof of concept has not been tested against it: it has early building blocks for 7 of the 24 requirements, with invented data.</div>
+</header>
+
+<div class="grid3">
+  <div class="card"><span class="stat">24</span><span>requirements in our breakdown (the protocol itself does not number them)</span></div>
+  <div class="card"><span class="stat">7</span><span>have an early building block in the proof of concept</span></div>
+  <div class="card"><span class="stat">0</span><span>tested against the protocol so far</span></div>
+</div>
+
+<section aria-labelledby="read-h">
+  <h2 id="read-h">How to read it</h2>
+  <p><b>Source:</b> MINVU, ORD. No. 1673 of 16 September 2025, “Actualiza Protocolo de Fiscalización de Obras en Proyectos Habitacionales Industrializada”, linked from <a href="https://www.minvu.gob.cl/construccion-industrializada/">MINVU's industrialised construction page</a>. The breakdown and wording are ours. MINVU has not reviewed or endorsed this page.</p>
+  <p><b>When a requirement counts as covered:</b> it has a platform function, a responsible role, a stored record and a passed acceptance test.</p>
+  <p><b>What stays with people:</b> the platform orders evidence and records decisions. Inspectors and SERVIU keep every legal decision.</p>
+</section>
+
+<section aria-labelledby="matrix-h">
+  <h2 id="matrix-h">The 24 requirements</h2>
+  <p class="jump"><span>Jump to:</span> <a href="#start">Project set-up (1–2)</a> <a href="#plant">In the plant (3–9)</a> <a href="#site">On site (10–14)</a> <a href="#docs">Documents and marking (15–19)</a> <a href="#folder">Notices and digital folder (20–24)</a></p>
+  <div class="tablewrap"><table class="matrix">
+    <thead><tr><th scope="col">No.</th><th scope="col">Requirement</th><th scope="col">Responsible</th><th scope="col">What DPPChile would do</th><th scope="col">Record kept</th><th scope="col">Expected gain: public inspection</th><th scope="col">Expected gain: companies</th><th scope="col">In the PoC today</th></tr></thead>
+    <tbody id="start">
+      <tr class="grp"><th scope="rowgroup" colspan="8">Project set-up</th></tr>
+      <tr id="r1"><td class="n">1</td><td data-label="Requirement">Declaration of industrialisation level (B1 or B2) filed with the project: works, manufacturer, VIT code, main material, and raw materials that comply with OGUC art. 5.5.1.<span class="sec">Protocol section: 1.1, 4.1, 9, Annex</span></td><td data-label="Responsible">Sponsoring entity (EP)</td><td data-label="What DPPChile would do">Project file with a structured declaration form. The category sets the inspection path of every component.</td><td data-label="Record kept">Signed declaration, category, VIT code</td><td data-label="Expected gain: public inspection">Category known before the inspector is assigned</td><td data-label="Expected gain: companies">Filled in once, reused in every folder</td><td data-label="In the PoC today"><span class="badge b-none">Not yet</span></td></tr>
+      <tr id="r2"><td class="n">2</td><td data-label="Requirement">Inspection path by category. B1: components enter the site with data sheets and checklists. B2: inspection is split between plant and site, by SERVIU staff or registered consultants.<span class="sec">Protocol section: 4.1, 4.2, 9</span></td><td data-label="Responsible">SERVIU</td><td data-label="What DPPChile would do">Role-based access for SERVIU, plant inspector and site inspector, with path rules by category.</td><td data-label="Record kept">Assigned inspectors, credentials, period</td><td data-label="Expected gain: public inspection">Clear responsibility at each step</td><td data-label="Expected gain: companies">No doubt about which documents are due</td><td data-label="In the PoC today"><span class="badge b-none">Not yet</span></td></tr>
+    </tbody>
+    <tbody id="plant">
+      <tr class="grp"><th scope="rowgroup" colspan="8">In the plant</th></tr>
+      <tr id="r3"><td class="n">3</td><td data-label="Requirement">The plant inspector checks, on random samples, that execution matches the approved specifications, drawings and construction details.<span class="sec">Protocol section: 4.2.1</span></td><td data-label="Responsible">Plant inspector</td><td data-label="What DPPChile would do">Inspection view with a random sample per batch, a checklist linked to the approved drawing version, and photos.</td><td data-label="Record kept">Checklist result, sample, drawing version, signature</td><td data-label="Expected gain: public inspection">Evidence of what was sampled and against which drawing</td><td data-label="Expected gain: companies">Faults found before dispatch</td><td data-label="In the PoC today"><span class="badge b-none">Not yet</span></td></tr>
+      <tr id="r4"><td class="n">4</td><td data-label="Requirement">Test reports of structural materials from a laboratory registered with MINVU, in the right area and with valid registration.<span class="sec">Protocol section: 4.2.1, 5</span></td><td data-label="Responsible">Manufacturer; plant inspector</td><td data-label="What DPPChile would do">AI proposes the values it reads in the report, and a rule checks laboratory registration, area and dates.</td><td data-label="Record kept">Report, laboratory registration number, batch link</td><td data-label="Expected gain: public inspection">Expired or missing tests flagged automatically</td><td data-label="Expected gain: companies">One report serves every panel of the batch</td><td data-label="In the PoC today"><span class="badge b-none">Not yet</span></td></tr>
+      <tr id="r5"><td class="n">5</td><td data-label="Requirement">Visit regime set by the resolution on plant inspection (Res. Ex. 702), including the inspection plan, the visit plan and the monthly report.<span class="sec">Protocol section: 4.2.1</span></td><td data-label="Responsible">Plant inspector</td><td data-label="What DPPChile would do">Visit calendar and log. The monthly report is generated from the records.</td><td data-label="Record kept">Plan, visits, monthly report</td><td data-label="Expected gain: public inspection">Report prepared from data already recorded</td><td data-label="Expected gain: companies">Visits planned around production</td><td data-label="In the PoC today"><span class="badge b-none">Not yet</span></td></tr>
+      <tr id="r6"><td class="n">6</td><td data-label="Requirement">Manufacturer registered with MINVU and with protocols that prove product traceability.<span class="sec">Protocol section: 4.2.1</span></td><td data-label="Responsible">Manufacturer; plant inspector</td><td data-label="What DPPChile would do">Manufacturer profile with resolution number and validity, plus component identity and event history.</td><td data-label="Record kept">Registration, traceability protocol, event history</td><td data-label="Expected gain: public inspection">Traceability shown per component, not only declared</td><td data-label="Expected gain: companies">Traceability protocol ready to show</td><td data-label="In the PoC today"><span class="badge b-info">Building block</span><span class="basis">Part identity and event history (T1, T3)</span></td></tr>
+      <tr id="r7"><td class="n">7</td><td data-label="Requirement">The quality manager documents the control of raw materials, construction process, regulatory compliance, tests, marking and installation systems.<span class="sec">Protocol section: 4.2.1</span></td><td data-label="Responsible">Manufacturer's quality manager</td><td data-label="What DPPChile would do">Quality-manager role, quality checks captured at each station, and data-quality alerts.</td><td data-label="Record kept">Quality record per component and batch</td><td data-label="Expected gain: public inspection">Self-control visible before the visit</td><td data-label="Expected gain: companies">Replaces paper forms</td><td data-label="In the PoC today"><span class="badge b-info">Building block</span><span class="basis">Factory quality readings; conflicting ones flagged (T5)</span></td></tr>
+      <tr id="r8"><td class="n">8</td><td data-label="Requirement">Loading for dispatch checked under quality control; transport and unloading protocols verified.<span class="sec">Protocol section: 4.2.1</span></td><td data-label="Responsible">Plant inspector; manufacturer; haulier</td><td data-label="What DPPChile would do">Dispatch, delivery and unloading events with checklist and photos.</td><td data-label="Record kept">Load list, checklist, time, signature</td><td data-label="Expected gain: public inspection">Damage can be placed in plant, transport or site</td><td data-label="Expected gain: companies">Fewer disputes and claims</td><td data-label="In the PoC today"><span class="badge b-info">Building block</span><span class="basis">Dispatch and delivery events; missing hand-over flagged (T4)</span></td></tr>
+      <tr id="r9"><td class="n">9</td><td data-label="Requirement">The plant inspector transfers the documents to the site inspector, with a handover meeting or a message on key observations.<span class="sec">Protocol section: 4.2.1, 8.2</span></td><td data-label="Responsible">Plant and site inspectors</td><td data-label="What DPPChile would do">Handover step: folder shared, observations listed, receipt confirmed.</td><td data-label="Record kept">Handover record, observations, date</td><td data-label="Expected gain: public inspection">No loss of information when the inspectors differ</td><td data-label="Expected gain: companies">No repeated requests for documents</td><td data-label="In the PoC today"><span class="badge b-none">Not yet</span></td></tr>
+    </tbody>
+    <tbody id="site">
+      <tr class="grp"><th scope="rowgroup" colspan="8">On site</th></tr>
+      <tr id="r10"><td class="n">10</td><td data-label="Requirement">Every element reaches the site with a digital folder validated by the plant inspector. The site inspector records acceptance and does not open closed panels.<span class="sec">Protocol section: 4.1, 4.2.2</span></td><td data-label="Responsible">Site inspector</td><td data-label="What DPPChile would do">Scanning the component opens its validated folder. Acceptance is recorded, with text ready for the site logbook (Libro de Obras).</td><td data-label="Record kept">Validation, acceptance, Libro de Obras entry</td><td data-label="Expected gain: public inspection">Hidden layers verified without opening the panel</td><td data-label="Expected gain: companies">No panels opened, no waiting for papers</td><td data-label="In the PoC today"><span class="badge b-info">Building block</span><span class="basis">One request returns every record of a part (T9)</span></td></tr>
+      <tr id="r11"><td class="n">11</td><td data-label="Requirement">Assembly checked against the manufacturer's procedures, with attention to joints, connections and electricity, water, sewerage and gas services.<span class="sec">Protocol section: 4.2.2</span></td><td data-label="Responsible">Site inspector; contractor</td><td data-label="What DPPChile would do">Assembly checklist opened by a scan at the location, and an installation event in the as-built record.</td><td data-label="Record kept">Checklist, connection photos, location</td><td data-label="Expected gain: public inspection">As-built evidence per component and joint</td><td data-label="Expected gain: companies">Correct instruction at the point of work</td><td data-label="In the PoC today"><span class="badge b-info">Building block</span><span class="basis">Installation record tied to the design model (T7, T8)</span></td></tr>
+      <tr id="r12"><td class="n">12</td><td data-label="Requirement">Assembly planned with the contractor (sequence and crew), and one representative unit built on site to calibrate the procedures.<span class="sec">Protocol section: 4.2.2</span></td><td data-label="Responsible">Contractor; site inspector</td><td data-label="What DPPChile would do">Assembly view with the planned sequence. The sample unit is recorded with observations and clarifications.</td><td data-label="Record kept">Sequence, crew, sample-unit record</td><td data-label="Expected gain: public inspection">Procedures agreed before repetition</td><td data-label="Expected gain: companies">Less rework in the following units</td><td data-label="In the PoC today"><span class="badge b-info">Building block</span><span class="basis">Planned order compared with actual order (T8)</span></td></tr>
+      <tr id="r13"><td class="n">13</td><td data-label="Requirement">Rejection of defective elements; on-site verification after transport damage; repair, or return and replacement.<span class="sec">Protocol section: 4.2.2</span></td><td data-label="Responsible">Site inspector; contractor; manufacturer</td><td data-label="What DPPChile would do">Non-conformity workflow: reject, repair or return, replace, close. The replacement keeps its link to the original.</td><td data-label="Record kept">Non-conformity, decision, repair, closure</td><td data-label="Expected gain: public inspection">Every rejection followed to its closure</td><td data-label="Expected gain: companies">Faster replacement, cause known</td><td data-label="In the PoC today"><span class="badge b-none">Not yet</span></td></tr>
+      <tr id="r14"><td class="n">14</td><td data-label="Requirement">MITO form P6 or the quality file names the document that proves the suitability of each element and component.<span class="sec">Protocol section: 4.2.2</span></td><td data-label="Responsible">Contractor; site inspector</td><td data-label="What DPPChile would do">Export of the proof list in the P6 layout, built from the passports.</td><td data-label="Record kept">P6 list with document links</td><td data-label="Expected gain: public inspection">Form P6 traceable to its evidence</td><td data-label="Expected gain: companies">No manual cross-referencing</td><td data-label="In the PoC today"><span class="badge b-none">Not yet</span></td></tr>
+    </tbody>
+    <tbody id="docs">
+      <tr class="grp"><th scope="rowgroup" colspan="8">Documents and marking</th></tr>
+      <tr id="r15"><td class="n">15</td><td data-label="Requirement">Eleven minimum documents available when the project is submitted: raw material tests; construction details; storage; handling; connections; transport; lifting; assembly; repair; element-specific instructions; use, care and maintenance manual.<span class="sec">Protocol section: 5</span></td><td data-label="Responsible">Manufacturer</td><td data-label="What DPPChile would do">Document set by product type, inherited by each component, with a completeness check before submission.</td><td data-label="Record kept">Eleven documents with version and validity</td><td data-label="Expected gain: public inspection">Incomplete submissions detected at entry</td><td data-label="Expected gain: companies">Written once per product type</td><td data-label="In the PoC today"><span class="badge b-none">Not yet</span></td></tr>
+      <tr id="r16"><td class="n">16</td><td data-label="Requirement">Complementary documents, if the plant inspector asks for them: plant layout, workstation description, storage areas.<span class="sec">Protocol section: 6</span></td><td data-label="Responsible">Manufacturer; plant inspector</td><td data-label="What DPPChile would do">Request and answer in the inspection view. The documents stay in the plant profile.</td><td data-label="Record kept">Request, documents, date</td><td data-label="Expected gain: public inspection">Context for planning visits</td><td data-label="Expected gain: companies">Reused in every project</td><td data-label="In the PoC today"><span class="badge b-none">Not yet</span></td></tr>
+      <tr id="r17"><td class="n">17</td><td data-label="Requirement">Each unit coded or marked (label, stamp or QR) with manufacturer, date, unit code, own weight and installation data, leading to all its technical information.<span class="sec">Protocol section: 7</span></td><td data-label="Responsible">Manufacturer</td><td data-label="What DPPChile would do">QR or RFID tag that leads to the passport, with the mandatory tag fields.</td><td data-label="Record kept">Identifier and tag fields</td><td data-label="Expected gain: public inspection">Same reading in any plant or site</td><td data-label="Expected gain: companies">One tag for production, logistics and inspection</td><td data-label="In the PoC today"><span class="badge b-info">Building block</span><span class="basis">Any of a part's codes leads to its records (T1)</span></td></tr>
+      <tr id="r18"><td class="n">18</td><td data-label="Requirement">Recommended performance data: mechanical resistance, fire safety, hygiene and environment, safety in use, noise, energy efficiency.<span class="sec">Protocol section: 7</span></td><td data-label="Responsible">Manufacturer</td><td data-label="What DPPChile would do">Six performance fields in the passport, aligned with construction product passports.</td><td data-label="Record kept">Performance values with their source</td><td data-label="Expected gain: public inspection">Compliance readable per component</td><td data-label="Expected gain: companies">Same data serve labels and exports</td><td data-label="In the PoC today"><span class="badge b-none">Not yet</span></td></tr>
+      <tr id="r19"><td class="n">19</td><td data-label="Requirement">Information available to the families, with the use, care and maintenance manual.<span class="sec">Protocol section: 7, 5</span></td><td data-label="Responsible">Manufacturer; owner</td><td data-label="What DPPChile would do">Public view of the home by QR, in plain Spanish, with an assistant that answers and cites its source.</td><td data-label="Record kept">Public view, manual version</td><td data-label="Expected gain: public inspection">Families informed without extra requests</td><td data-label="Expected gain: companies">Fewer after-sales questions</td><td data-label="In the PoC today"><span class="badge b-none">Not yet</span></td></tr>
+    </tbody>
+    <tbody id="folder">
+      <tr class="grp"><th scope="rowgroup" colspan="8">Notices and digital folder</th></tr>
+      <tr id="r20"><td class="n">20</td><td data-label="Requirement">Permanent communication from the plant inspector to SERVIU by official e-mail: visits, progress against schedule and relevant events.<span class="sec">Protocol section: 8.1</span></td><td data-label="Responsible">Plant inspector</td><td data-label="What DPPChile would do">Progress taken from production events, with an automatic notice to the official e-mail address and a copy in the record.</td><td data-label="Record kept">Notices, progress, date</td><td data-label="Expected gain: public inspection">Progress known without asking</td><td data-label="Expected gain: companies">No separate progress reports</td><td data-label="In the PoC today"><span class="badge b-none">Not yet</span></td></tr>
+      <tr id="r21"><td class="n">21</td><td data-label="Requirement">Immediate notice to SERVIU of any non-compliance with the approved project, and corrective action by the contractor.<span class="sec">Protocol section: 8.1</span></td><td data-label="Responsible">Plant inspector; SERVIU; contractor</td><td data-label="What DPPChile would do">Alert from the non-conformity workflow, with recipient, deadline and closure.</td><td data-label="Record kept">Alert, corrective action, closure</td><td data-label="Expected gain: public inspection">Time from fault to notice is measured</td><td data-label="Expected gain: companies">Correction starts in the plant</td><td data-label="In the PoC today"><span class="badge b-none">Not yet</span></td></tr>
+      <tr id="r22"><td class="n">22</td><td data-label="Requirement">All information in a digital folder that guarantees information security, with the content of the manufacturer and of the plant inspector, delivered to MINVU.<span class="sec">Protocol section: 8.3</span></td><td data-label="Responsible">Plant inspector</td><td data-label="What DPPChile would do">Access rights, audit log, version control and signed export. Data stay with each owner.</td><td data-label="Record kept">Audit log, signed export</td><td data-label="Expected gain: public inspection">Every change can be traced</td><td data-label="Expected gain: companies">Company data shared only by role</td><td data-label="In the PoC today"><span class="badge b-none">Not yet</span></td></tr>
+      <tr id="r23"><td class="n">23</td><td data-label="Requirement">Folder organised in items 0 to 13: index, background, specifications, accreditations, architecture, water, gas, sewerage, electricity, structure, images, minimum documents, coding, annexes.<span class="sec">Protocol section: 8.3</span></td><td data-label="Responsible">Plant inspector</td><td data-label="What DPPChile would do">One command generates the 14-item folder and its index, and lists what is missing.</td><td data-label="Record kept">Folder with index and gaps</td><td data-label="Expected gain: public inspection">Same structure in every project</td><td data-label="Expected gain: companies">Folder built from records, not by hand</td><td data-label="In the PoC today"><span class="badge b-none">Not yet</span></td></tr>
+      <tr id="r24"><td class="n">24</td><td data-label="Requirement">Inspection inserted in the quality control of the whole production process, without stopping production.<span class="sec">Protocol section: 1.1</span></td><td data-label="Responsible">All roles</td><td data-label="What DPPChile would do">Inspection reads the events already captured for production, so nothing is captured twice.</td><td data-label="Record kept">Inspection events next to production events</td><td data-label="Expected gain: public inspection">Remote preparation, visits used for checking</td><td data-label="Expected gain: companies">Production is not interrupted</td><td data-label="In the PoC today"><span class="badge b-none">Not yet</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Requirement 5 depends on Resolution (Res. Ex.) 702, which we have read only in summary. Its monthly report format still has to be checked against the full text.</p>
+</section>
+
+<section aria-labelledby="folder-h">
+  <h2 id="folder-h">How the 14-item digital folder would be filled</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th scope="col">Item</th><th scope="col">Content</th><th scope="col">Source in DPPChile</th></tr></thead>
+    <tbody>
+      <tr><td>0</td><td>Index</td><td>Generated automatically, with a list of missing items</td></tr>
+      <tr><td>1</td><td>General background</td><td>Project file and declaration; DITEC sheet if the home is a VIT</td></tr>
+      <tr><td>2</td><td>Technical specifications</td><td>Approved version, linked to the project</td></tr>
+      <tr><td>3</td><td>Accreditations (thermal, acoustic, fire)</td><td>Performance fields and certificates of the passport</td></tr>
+      <tr><td>4</td><td>Architecture</td><td>Plant checklists against the drawings approved by SERVIU</td></tr>
+      <tr><td>5–8</td><td>Water, gas, sewerage, electricity</td><td>Plant checklists and tests, only when the work is done in the plant</td></tr>
+      <tr><td>9</td><td>Structure</td><td>Plant checklists, structural tests, connections</td></tr>
+      <tr><td>10</td><td>Images</td><td>Photos attached to inspection and production events</td></tr>
+      <tr><td>11</td><td>Minimum documents</td><td>The eleven documents of section 5, by product type</td></tr>
+      <tr><td>12</td><td>Coding</td><td>Tag type and the fields it shows</td></tr>
+      <tr><td>13</td><td>Annexes</td><td>Any other document the plant inspector adds</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section aria-labelledby="terms-h">
+  <h2 id="terms-h">Terms used</h2>
+  <dl class="terms">
+    <div><dt>B1, B2</dt><dd>Industrialisation levels in the protocol. B1 components enter the site with data sheets and checklists; B2 inspection is split between plant and site.</dd></div>
+    <div><dt>SERVIU</dt><dd>Regional housing and urbanisation service, in charge of the inspection.</dd></div>
+    <div><dt>SEREMI</dt><dd>MINVU's regional ministerial secretariat.</dd></div>
+    <div><dt>Plant and site inspectors</dt><dd>FTO de planta and FTO de obra in the protocol.</dd></div>
+    <div><dt>EP</dt><dd>Sponsoring entity (entidad patrocinante) of the housing project.</dd></div>
+    <div><dt>VIT</dt><dd>Standard industrialised home (vivienda industrializada tipo).</dd></div>
+    <div><dt>DITEC</dt><dd>MINVU's technical division.</dd></div>
+    <div><dt>OGUC</dt><dd>Chile's general building and planning ordinance.</dd></div>
+    <div><dt>MITO</dt><dd>MINVU's technical inspection manual for building works.</dd></div>
+  </dl>
+</section>
+
+<footer>
+  <p><b>Escuela de Construcción Civil (ECC-UC) · CENAMAD</b></p>
+  <p>DPPChile proof of concept · matrix version 1, 22 December 2026 · <a href="poc.html">Back to the results</a></p>
+  <p class="rights">© 2026 Diego Calvetti. All rights reserved. DPPChile™ is a trademark of Diego Calvetti. Registration in progress with INAPI (Chile).</p>
+</footer>
+</div>
+</body>
+</html>
