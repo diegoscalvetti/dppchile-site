@@ -8,6 +8,7 @@ All data is invented (building ESM-01, seed 4411).
 |---|---|
 | `index.html` | Landing page: the idea, the four records (DPP, EPM, DBL, DTw), routes per audience |
 | `poc.html` | Proof of concept results: architecture, tests T1–T11, assembly state, example questions |
+| `minvu.html` | MINVU inspection protocol (ORD. 1673/2025): 24-requirement matrix, design target versus what the PoC has today |
 | `mockups/` | Five standalone mockups (A walkthrough, B scan app, C poster, D twin replay, E BPMN) |
 | `twin/` | Static snapshot of the PoC's live assembly-state view, with each part's joined record as JSON |
 | `figures/` | Figures from `docs/figures/` |
